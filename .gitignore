@@ -65,6 +65,8 @@ Badil.Web/node_modules/
 Badil.Web/dist/
 Badil.Web/.env
 Badil.Web/.env.local
+.vercel/
+Badil.Web/.vercel/
 
 # Production secrets & local SQLite databases
 Badil.API/appsettings.Production.json
